@@ -1,0 +1,7 @@
+{
+  "name": "rtl-dialog",
+  "version": "0.1.0",
+  "description": "Reads Arabic lines in Claude Code's question dialog right-to-left, so mixed Arabic and English stays in order",
+  "author": { "name": "Amr Mustafa" },
+  "license": "MIT"
+}

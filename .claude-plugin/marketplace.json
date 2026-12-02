@@ -1,0 +1,6 @@
+{
+  "name": "rtl-dialog",
+  "owner": { "name": "Amr Mustafa" },
+  "metadata": { "description": "Right-to-left reading for Arabic lines in Claude Code's question dialog" },
+  "plugins": [{ "name": "rtl-dialog", "source": "./" }]
+}
